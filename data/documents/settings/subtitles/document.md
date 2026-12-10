@@ -16,7 +16,7 @@ Find it in **Settings > Playback > Subtitles**, or adjust the same options mid-p
 | **Font Size** | Small, Medium (default), Large, Extra Large |
 | **Text Color** | White (default), Yellow, Cyan, Green, Magenta |
 | **Background Style** | None, Drop Shadow (default), Outline, Background Box |
-| **Brightness** | Dim the text for dark-room viewing |
+| **Brightness** | Separate **SDR**, **HDR**, and **Dolby Vision** sliders to dim text subtitles for dark-room viewing. Until HDR is changed it follows SDR, and Dolby Vision follows HDR |
 | **Background Opacity** | How solid the box is (Background Box only) |
 | **Position** | Raise subtitles higher from the bottom of the screen |
 

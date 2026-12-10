@@ -10,7 +10,7 @@ Request movies and shows through Seerr, track their progress, and (for admins) a
 
 Open anything requestable in Discover or Search and press **Request**.
 If nothing needs deciding, the request submits straight away.
-Requests route to your Radarr setup through Seerr.
+With the advanced requests permission in Seerr, you can choose the target Radarr server, quality profile, and root folder before submitting.
 
 ## Requesting a TV Show
 
@@ -18,7 +18,7 @@ Shows give you more control:
 
 1. Press **Request**
 2. **Choose Seasons**: all seasons, or pick individual ones
-3. **Choose Quality** (only shown if your Seerr account has the advanced requests permission)
+3. **Server, Quality & Folder** (shown if your Seerr account has the advanced requests permission, letting you pick the Sonarr server, quality profile, and root folder)
 4. Confirm
 
 Seasons already in your library, already requested, or processing are locked with their status shown, so you can't double-request.

@@ -111,10 +111,10 @@ On Apple TV, the Pins row on Home is where you open and arrange your Pins.
 |--------|--------------|
 | **Select a single Pin** | A movie, show, episode, or one timestamp follows [Impatient Mode](/settings/home#impatient-mode): it plays right away when Impatient Mode applies, otherwise it opens the item. A person, genre, or other browse Pin opens its page |
 | **Select a card with several moments** | A picker offers **Play from** each moment and **Go to Item** |
-| **Hold Select on a card** | The same picker, or for a single Pin a menu with **Play** and **Go to Item**. Both add **Move** and **Delete** |
+| **Hold Select on a card** | The same picker, or for a single Pin a menu with **Play** and **Go to Item**. Both add **Move** and **Remove** |
 
-**Delete** removes the whole card.
-For a card with several moments, Neptune first asks "Delete [name]?" and tells you how many pinned moments will be removed.
+**Remove** takes the Pin off Home without deleting the media item.
+For a card with several moments, Neptune first asks "Remove [name]?" and tells you how many pinned moments will be removed.
 The picker also keeps **Remove Pin** for a single moment.
 
 **Move** lifts the Pin out of the row.

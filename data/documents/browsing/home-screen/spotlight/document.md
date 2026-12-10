@@ -29,6 +29,7 @@ Each item is featured for one of these reasons, and its headline follows it:
 | **New Season** | A season that premiered within the last two weeks in a show you've watched before |
 | **New Series** | A show that premiered within the last two weeks |
 | **New Release** | A recent movie release, using its home-release date when TMDB enrichment is available |
+| **Featured Rows** | Titles from [Custom Sections](/browsing/home-screen/custom-sections) with **Feature in Spotlight** enabled |
 | **Recently Added** | Recent library additions used to fill a short rotation |
 
 ## How Items Are Ranked
@@ -95,30 +96,30 @@ On Apple TV, it also pauses while you browse the rows or open an item's page.
 
 On Apple TV, leave the Spotlight alone for four items and everything over the artwork fades away.
 The artwork keeps rotating as a gallery.
-Press any button to bring everything back.
-That press does nothing else.
+Press Left or Right to page through items while in the screensaver, or press any other button to bring everything back.
+That wake-up press does nothing else.
 
 Turn this off with **Settings > Home > Spotlight > Spotlight Screensaver**.
 
-## Fullscreen
+## Spotlight Style
 
-On Apple TV, **Settings > Home > Spotlight > Fullscreen** changes how the header gives way to the rows:
+Choose how Spotlight sits on the page in **Settings > Home > Spotlight**:
 
-| Setting | Behavior |
-|---------|----------|
-| **On** | Spotlight fills the screen. Down fades into the rows; Up from the first row brings Spotlight back |
-| **Off** | The first row peeks in beneath the header, and the page scrolls between Spotlight and the rows |
+On Apple TV, **Spotlight Style** offers three options:
 
-Fullscreen is on by default.
-Fullscreen was called Immersive Spotlight in earlier versions.
-iPhone and iPad use their touch header without this switch.
+| Style | Behavior |
+|-------|----------|
+| **Default** | Large header with the first row peeking beneath, and the page scrolls between Spotlight and the rows |
+| **Fullscreen** | Spotlight fills the screen. Down fades into the rows; Up from the first row brings Spotlight back |
+| **Windowed** | Always displays as an inline card, even in first place, on Home, Movies, Shows, and Music |
 
-In both layouts, moving between the Spotlight and the rows shifts focus like a camera.
-The artwork blurs as the rows come into focus, and the reverse on the way back.
+**Default** is the default for new accounts.
+**Blur First Row** applies to **Default** (keeps the peeking row softly out of focus until you move down, on by default).
+**Spotlight Screensaver** applies to **Default** and **Fullscreen**.
+Only the options that apply to the active style appear beneath **Spotlight Style**.
 
-With Fullscreen off, **Blur First Row** keeps the row that peeks in below the header softly out of focus until you move down to it.
-It is on by default.
-Turn it off to keep that row sharp.
+On iPhone and iPad, **Windowed** is a switch under **Settings > Home > Spotlight** (off by default).
+Turn it on to show Spotlight as an inline card even at the top of Home, Movies, and Shows, restoring pull-to-refresh on Home.
 
 ## Spotlight Header
 
@@ -167,6 +168,7 @@ Open **Settings > Home > Spotlight > Spotlight Content** to choose what appears:
 - **New Movies**
 - **New Shows**
 - **Continue Watching**
+- **Featured Rows**
 - **Recently Added**
 
 At least one type stays enabled.
@@ -200,9 +202,11 @@ Each content tab builds its own Spotlight:
 |---------|-------------|
 | **Spotlight Content** | Choose content types and Automatic or Custom priority |
 | **Spotlight Limit** | Maximum items in the rotation, default 8. Apple TV offers 4, 6, 8, 10, or 12; iPhone and iPad offer 4, 8, or 12 |
+| **Hide Watched** | Leave out movies and episodes you've watched and shows you've finished. Items in progress still appear as Continue Watching. Off by default |
 | **Spotlight Header** | Default, or Customize which parts show over the artwork |
-| **Fullscreen** | Apple TV only. Choose the full-screen fade or the scrolling header |
-| **Blur First Row** | Apple TV only. Keep the peeking first row out of focus when Fullscreen is off. On by default |
-| **Spotlight Screensaver** | Apple TV only. Fade the details at idle and let the artwork keep rotating. On by default |
+| **Spotlight Style** | Apple TV only. Choose **Default**, **Fullscreen**, or **Windowed** |
+| **Windowed** | iPhone and iPad. Always show Spotlight as an inline card, even in first place. Off by default |
+| **Blur First Row** | Apple TV only (Default style). Keep the peeking first row out of focus. On by default |
+| **Spotlight Screensaver** | Apple TV only (Default and Fullscreen styles). Fade the details at idle and let the artwork keep rotating. On by default |
 
 Spotlight choices follow your account when [Settings Sync](/plugins/mdm/settings-sync) is enabled.

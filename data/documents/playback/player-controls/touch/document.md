@@ -92,7 +92,7 @@ You can reorder every action and hide any action except Audio and Subtitles.
 
 ## Keyboard
 
-With a hardware keyboard connected, press the spacebar to play or pause.
+With a hardware keyboard connected, press the spacebar to play or pause, and press the Left and Right arrow keys to skip back or forward by your Skip Interval (when Playback Lock is off and the stream can seek).
 
 ## Orientation
 

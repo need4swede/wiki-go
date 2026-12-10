@@ -44,6 +44,7 @@ Long-press any card to add it to [Library Pins](/library/shortcuts) or mark it p
 
 ## Behavior Notes
 
+- Rows follow the order your server gives, so a show that just gained new episodes sits near the front, matching your server's web app.
 - Row length is configurable in **Settings > Home > Sections**.
 - Empty libraries don't get a row; if everything is empty the section hides itself.
 - Cached data displays instantly on launch while fresh data loads in the background.

@@ -62,6 +62,7 @@ Changes apply to the supported pages on that device.
 ## Description Toggles
 
 On iPhone and iPad, Minimal offers separate choices for showing the item description and episode descriptions.
+When a movie or show description is cut short in Minimal, **Read More** (or tapping the text) opens the full description in a sheet.
 Use those to trim the visible text while retaining playback and other actions.
 Episode spoiler protection has its own controls under Appearance.
 See [Cards & Backdrops](/personalization/cards-and-backdrops#spoiler-controls).

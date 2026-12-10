@@ -55,6 +55,11 @@ An account PIN is still required when that account has one.
 Select Search to open the search keyboard, then type or dictate.
 Neptune opens Search with your query.
 
+### Active Sessions
+
+When a [Beam Sync](/playback/links-and-remote-control#beam-sync) session is available to join nearby or on your server, an **Active Sessions** control appears in Compass: a Beam icon beside the corner pill on Apple TV, a Beam button on the iPhone Sidebar, a button beside the Dial, or an indicator on the Pill's Home button.
+Select it to join without opening the same title first.
+
 ### Send Logs
 
 Select the diagnostic info button, or hold Play/Pause for one second while browsing or in Compass.
@@ -79,7 +84,7 @@ The **Navigation** row is always the first row, on Apple TV and iPhone.
 It holds the app's pages together, including the page you're on.
 Its pages can be reordered and renamed, but can't be removed or moved to another row.
 Nothing can be placed above it.
-Optional pages still follow your navigation visibility settings and account access.
+Optional pages still follow your navigation visibility settings and account access, and on Apple TV you can add **Downloads** to open **Settings > Downloads**.
 You can add separate copies of page shortcuts to other rows.
 
 Compass Shortcuts are separate from [Pins](/library/shortcuts).

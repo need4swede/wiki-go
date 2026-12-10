@@ -73,12 +73,14 @@ Use long presses to bring up additional options.
 
 | Setting | Description |
 | --- | --- |
-| **Spotlight Content** | Show or hide content types and choose Automatic or Custom priority |
+| **Spotlight Content** | Show or hide content types (including Featured Rows) and choose Automatic or Custom priority |
 | **Spotlight Limit** | Maximum items in the rotation, default 8. Apple TV offers 4, 6, 8, 10, or 12; iPhone and iPad offer 4, 8, or 12 |
+| **Hide Watched** | Leave out watched movies, episodes, and finished shows. Off by default |
 | **Spotlight Header** | Default shows the logo and headline. Customize picks the parts that show over the artwork |
-| **Fullscreen** | Apple TV only. On fades between the full-screen header and the rows; Off lets the page scroll with the first row peeking below |
-| **Blur First Row** | Apple TV only. With Fullscreen off, keeps the peeking first row softly out of focus until you move down. On by default |
-| **Spotlight Screensaver** | Apple TV only. After a few idle items, the details fade away and the artwork keeps rotating. On by default |
+| **Spotlight Style** | Apple TV only. Choose **Default** (peeking first row), **Fullscreen**, or **Windowed** (inline card) |
+| **Windowed** | iPhone and iPad. Always show Spotlight as an inline card, even in first place. Off by default |
+| **Blur First Row** | Apple TV only (Default style). Keeps the peeking first row softly out of focus until you move down. On by default |
+| **Spotlight Screensaver** | Apple TV only (Default and Fullscreen styles). After a few idle items, the details fade away and the artwork keeps rotating. On by default |
 
 Custom priority gives types near the top more space in the rotation while keeping a mix of enabled types.
 At least one content type stays on.
@@ -93,6 +95,7 @@ Row limits and behavior for the Home screen sections:
 | Setting | Description |
 | --- | --- |
 | **Continue Watching** | Row limit |
+| **Combine with Next Up** | Show Continue Watching and Next Up together as **Continue Watching & Next Up** (on by default for new accounts) |
 | **Next Up** | Row limit |
 | **Next Up Cutoff** | Drop shows untouched for 30, 90, 180, or 365 days, or never |
 | **Recently Added** | Row limit |
@@ -101,6 +104,5 @@ Row limits and behavior for the Home screen sections:
 | **Include Seerr in Recommendations** | Blend requestable titles into Recommended |
 | **New Release Threshold** | The [New Releases](/browsing/home-screen/new-releases) window, 7 to 90 days |
 
-On Apple TV, select **Customize Home Screen Layout** in this category to reorder or hide sections and add [Custom Sections](/browsing/home-screen/custom-sections).
-On iPhone and iPad, the same **Customize Home Screen Layout** row is in this category.
-On iPad you can also open Home's **Options** from the navigation pill, then choose **Edit Layout**.
+Select **Edit Home Layout** in this category to reorder, hide, or configure sections and add [Custom Sections](/browsing/home-screen/custom-sections).
+You can also open **Edit Home Layout** from any Home card's hold menu, or on iPad by holding Home in the navigation pill, sliding to **Options**, and choosing **Edit Layout**.

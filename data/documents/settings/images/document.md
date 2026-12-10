@@ -34,10 +34,10 @@ When an item's artwork fails to load or goes missing, Neptune quietly re-fetches
 
 ## Replaced Artwork
 
-On Jellyfin, when an administrator replaces an image, Neptune shows the new picture everywhere without a restart.
-This covers a backdrop, poster, or logo changed with Edit Images or by Refresh Metadata, a person's portrait, and an account picture.
+On Jellyfin and Plex, when an administrator replaces an image with **Edit Images**, Neptune shows the new picture everywhere without a restart.
+On Jellyfin, this also covers a backdrop, poster, or logo changed by Refresh Metadata, a person's portrait, and an account picture.
 Spotlight colors follow the new backdrop.
-A change made in Jellyfin's own dashboard appears the next time Neptune refreshes.
+A change made in the server's own dashboard appears the next time Neptune refreshes.
 
 ## System Behavior
 

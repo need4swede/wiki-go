@@ -25,7 +25,7 @@ Over it sit a headline and a row of counts.
   With nothing new, it tells you how many titles are unwatched instead.
 - **Movies**, **Shows**, **Episodes**, and **Unwatched** counts.
   A count your server can't supply is left out.
-- **Overview**, **Browse**, **Surprise Me**, and **Edit** buttons.
+- **Overview**, **Browse**, **Movies**, **Shows**, **Surprise Me**, and **Edit** buttons.
 
 On Apple TV, Surprise Me is the dice button and Edit is the pencil.
 The poster wall pauses while the header is off screen and holds still when Reduce Motion is on.
@@ -54,7 +54,7 @@ Wander is a row of doors into your library.
 Each visit offers a decade, a year from another decade, a person, a studio or network, a genre, and a mood.
 Each door opens its [set page](/library/set-pages).
 
-### Edit Library
+### Edit Library Layout
 
 Select **Edit** to reorder the sections or hide the ones you don't use.
 Browse by moves and hides as one section.

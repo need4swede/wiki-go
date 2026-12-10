@@ -48,6 +48,9 @@ If your TV doesn't support Dolby Vision, Trident falls through to the next forma
 | TV supports HDR10 | HDR10 |
 | SDR-only TV | SDR |
 
+For Dolby Vision titles, **Dynamic Range** in the [Playback Menu](/playback/playback-menu#video)'s Video category also lets you switch to the HDR10 base layer manually.
+If Dolby Vision fails on a file, Neptune remembers it and starts the next play on the base layer.
+
 ## Requirements
 
 ### Apple TV 4K

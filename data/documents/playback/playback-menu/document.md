@@ -71,6 +71,7 @@ Audio and Subtitles cannot be hidden on Apple TV, iPhone, or iPad.
 Choose another track without leaving the player.
 
 **Preset** applies an EQ profile: **Default**, **Bass** for more low end, or **Voice** for clearer dialogue.
+Both **Preset** and **Night Mode** are disabled while Dolby Atmos passthrough is active.
 
 **Night Mode** tames loud music and effects so late-night viewing doesn't wake the house.
 Set it to **On**, or **Auto** to engage on a schedule (10:00 PM to 7:00 AM by default, adjustable in Settings).
@@ -90,6 +91,7 @@ On Apple TV, hold Select on a setting for reset options.
 **Find More Subtitles** searches for an additional subtitle beyond what the server provides and downloads it to the device, synchronized to the exact playback. Part of [Subtitles Pro](/neptune-pro/subtitles).
 
 **Style** adjusts appearance without leaving playback: font size, text color, background style, and brightness.
+Brightness adjusts separately for **SDR**, **HDR**, and **Dolby Vision** based on what is playing.
 The same options live in [Subtitle Style](/settings/subtitles) settings.
 
 **Timing** opens a live offset adjuster (up to 5 seconds either way in 0.1 s steps) for subtitle files that don't quite line up.
@@ -120,6 +122,9 @@ Playback Speed works on every server, for streamed and downloaded videos.
 - Beam Sync always plays at Normal. The row says it isn't available during an active Beam Sync session.
 - Pre-rolls play at Normal. Your speed applies to the feature that follows.
 - A slow connection can rebuffer sooner at higher speeds.
+
+**Dynamic Range** appears for Dolby Vision titles so you can switch to the HDR10 base layer if needed.
+If Dolby Vision playback fails on a file, Neptune remembers it and starts the next play on the base layer.
 
 **De-interlacing** controls combing removal for interlaced sources like DVDs and TV broadcasts: **Auto** engages when frames are flagged interlaced, **On** forces it, **Off** never de-interlaces.
 Available on the Trident engine.

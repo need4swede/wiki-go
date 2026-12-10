@@ -12,7 +12,7 @@ The home screen is made up of the following sections, listed in default order:
 |---------|-------------|
 | [Spotlight](/browsing/home-screen/spotlight) | Artwork header with Play, Details, and a rotating selection of what to watch next |
 | [Libraries](/browsing/home-screen/libraries) | Your media libraries as artwork cards |
-| [Continue Watching](/browsing/home-screen/continue-watching) | Movies and episodes you started but didn't finish, with progress bars |
+| [Continue Watching](/browsing/home-screen/continue-watching) | Movies and episodes you started but didn't finish, with progress bars. Combined with Next Up by default as **Continue Watching & Next Up** |
 | [Pins](/browsing/home-screen/pins) | Your pinned items, people, browse filters, and playback moments |
 | [Downloads](/browsing/home-screen/downloads) | Media saved to this device for offline playback (Neptune Pro) |
 | [Next Up](/browsing/home-screen/next-up) | The next unwatched episode from each show you're watching |
@@ -25,7 +25,7 @@ The home screen is made up of the following sections, listed in default order:
 | [Because You Watched](/browsing/home-screen/because-you-watched) | Similar titles based on movies you've watched (requires plugin) |
 
 The **Pins** row shows your [Pins](/library/shortcuts).
-On Apple TV, hold Select on a Pin to **Move** or **Delete** it.
+On Apple TV, hold Select on a Pin to **Move** or **Remove** it.
 Pin an item from its detail page or with a long press or touch-and-hold and it shows up here.
 The same gesture on an existing Pin offers removal.
 
@@ -39,18 +39,26 @@ Long-press any content card to open the quick actions modal:
 
 ## Customizing Sections
 
-On Apple TV, open **Settings > Home > Sections > Customize Home Screen Layout**.
-On iPhone and iPad, open the same row under **Settings > Home > Sections**.
+Open **Edit Home Layout** from **Settings > Home > Sections > Edit Home Layout**, or by holding any card on Home and choosing **Edit Home Layout**.
 On iPad you can also hold the Home control in the navigation pill, slide to **Options**, then choose **Edit Layout**.
-The editor shows every section as a labeled card:
+
+On Apple TV, the editor opens directly over Home:
 
 | Action | How |
 |--------|-----|
-| **Move a section** | Focus it, press Move, pick the new position |
-| **Hide a section** | Focus it, press the eye button |
-| **Show a section** | Focus a hidden section, press the eye button again |
-| **Start over** | Press Restore Default |
-| **Save and exit** | Press Done or Back |
+| **Move a section** | Focus it, press Select to pick it up, move with Up or Down, press Select to put it down, or Back to put it back |
+| **Row options** | Press Play/Pause for **Row Settings**, **Add Section Below**, **Hide** or **Show**, and **Edit**, **Duplicate**, or **Delete** on Custom Sections |
+| **Add a section** | Choose **Add Section** or **Add Section Below** |
+| **Start over** | Choose **Restore Default** at the bottom |
+| **Save and exit** | Press Back |
+
+On iPhone and iPad, rows appear as cards over a blurred Home.
+Drag a row by its handle to move it, or tap **…** for **Row Settings**, **Add Section Below**, **Hide**, and Custom Section actions.
+Hidden rows stay folded in place on every platform.
+
+**Row Settings** lets you change a built-in row's own **Settings > Home** options right in the editor, including row limits, **Next Up Cutoff**, **Combine with Next Up**, **Combine Recently Added**, **Include Seerr in Recommendations**, **New Release Threshold**, and Spotlight's **Hide Watched**.
+Server-managed settings show a lock.
+When **Continue Watching** and **Next Up** are combined, the editor shows them as one row named **Continue Watching & Next Up**; turning Combine off in its Row Settings splits them back into two rows.
 
 Spotlight becomes the page header when it's first.
 Move it below another section and it becomes a card in that position instead; hide it to remove it.
@@ -68,16 +76,9 @@ See [Home Settings](/settings/home).
 
 ## Movies, Shows & Music Tabs
 
-The optional **Movies** and **Shows** tabs use the same configurable sections as Home but filter their content:
-
-- **Movies tab:** Spotlight shows only movies, content rows show only movies
-- **Shows tab:** Spotlight shows episodes, seasons, and shows; content rows show only TV content
-
-Some sections are restricted by tab.
-Next Up is hidden on Movies because it only contains episodes, Because You Watched is hidden on Shows because it is movie-based, and Collections stays on Home because a collection can mix media types.
-Libraries, Pins, and Downloads appear on Home, Movies, and Shows with content filtered for the current tab.
-
-If you have multiple movie or show libraries, a library picker appears at the top letting you filter by library or view all.
+The optional **Movies** and **Shows** pages have their own timeline layout rather than repeating Home's sections.
+Both open on **Now**, with your latest arrivals and what's coming next (when Seerr is connected), along with dedicated rows such as **Released on This Day**, **Born on This Day**, and inline people galleries.
+They also appear in **Library**'s header and in Compass, and let you filter by a specific library.
 
 The **Music** tab is a dedicated music-video experience rather than another Home filter.
 It combines your music-video libraries into its own Spotlight, Continue Watching, Recently Added, Artists, and music-video Pins content.

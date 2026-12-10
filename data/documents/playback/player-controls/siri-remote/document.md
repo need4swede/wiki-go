@@ -87,6 +87,7 @@ Seven buttons show by default:
 
 Audio, Subtitles, Video, Chapters, Episodes, and Info open the [Playback Menu](/playback/playback-menu) on the right side of the screen.
 Left/right switches categories, up/down moves through the rows, and Select applies a choice.
+Holding an arrow key keeps adjusting **A/V Sync**, **Subtitle Offset**, **Subtitle Position**, and Settings sliders until you let go.
 Back closes expanded options before closing the menu and returning to the action row.
 
 The Subtitles icon fills while subtitles are on.

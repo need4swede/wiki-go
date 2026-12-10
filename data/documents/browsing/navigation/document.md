@@ -14,8 +14,8 @@ iPad uses a navigation pill at the bottom of the screen.
 |------|-------------|
 | **Search** | Find movies, shows, music, and people |
 | **Home** | Personalized content hub |
-| **Movies** | Home sections filtered to movies |
-| **Shows** | Home sections filtered to TV content |
+| **Movies** | Dedicated movie timeline with arrivals, upcoming Seerr releases, and curated rows |
+| **Shows** | Dedicated TV timeline with arrivals, upcoming Seerr episodes, and curated rows |
 | **Library** | Browse and filter your collection |
 | **Discover** | Browse and request, when Seerr is connected |
 | **Music** | Apple TV's music-video experience |
@@ -23,6 +23,7 @@ iPad uses a navigation pill at the bottom of the screen.
 
 Some pages depend on your server's content, permissions, and navigation preferences.
 Movies, Shows, and Music can be enabled in **Settings > Home > Navigation**.
+On Apple TV, **Downloads** can also be added to Navigation to open **Settings > Downloads**.
 
 ## Apple TV
 
@@ -88,12 +89,11 @@ Music combines music-video libraries into one artist-first view.
 
 ## Screen Customization
 
-For Home section order and visibility, open **Settings > Home > Sections > Customize Home Screen Layout**.
+For Home section order, visibility, and row settings, open **Settings > Home > Sections > Edit Home Layout**, or hold any card on Home and choose **Edit Home Layout**.
 See [Customizing Sections](/browsing/home-screen#customizing-sections).
 
-On iPad, hold Home in the navigation pill and slide to **Options**, then choose **Edit Layout**.
-On iPhone, use **Settings > Home > Sections > Customize Home Screen Layout**.
-Editing Compass changes shortcuts; editing a Home screen changes its content sections.
+On iPad, you can also hold Home in the navigation pill and slide to **Options**, then choose **Edit Layout**.
+Editing Compass changes shortcuts; editing Home changes its content sections.
 
 ## Spotlight Navigation
 

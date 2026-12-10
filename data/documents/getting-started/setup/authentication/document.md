@@ -38,6 +38,8 @@ Neptune then signs you in to the selected server.
 5. Select an owned or shared server
 
 Neptune gets the server list from Plex after you sign in.
+In **Settings > Accounts > Add Account**, choosing a Plex server already on the device prompts for the Plex code and **Who's watching?** so you can add a Plex Home member (managed or not) without a second Plex account.
+Plex allows up to 10 profile switches per minute across all Plex apps on a Plex Home account.
 
 ## Silo
 
