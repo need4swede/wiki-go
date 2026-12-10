@@ -60,6 +60,8 @@ The collection page shows its poster, name, overview, and a grid of its members.
 Tap a title to open its normal detail page.
 Touch and hold a card for its available actions.
 
+On Jellyfin and Emby, [Beam](/playback/links-and-remote-control#beam--devices-neptune-pro) in the collection's menu sends its titles to another device in order. Requires Neptune Pro.
+
 ## Theme Songs
 
 On Apple TV with Jellyfin, a collection's theme music can play while its page is open.

@@ -52,6 +52,7 @@ Available actions vary by item type:
 | **Trailer** | Play a trailer when available. Prefers local trailer files, otherwise opens YouTube (see [Extras](/browsing/item-details/extras)) |
 | **Mark Played** | Toggle played status |
 | **Add Favorite** | Toggle favorite status |
+| **Beam** | Send the title to another device (Jellyfin and Emby, Neptune Pro) or watch together with Beam Sync (Server, Local, or Relay). See [Beam](/playback/links-and-remote-control#beam--devices-neptune-pro) |
 | **Shuffle** | (Series) Play a random episode with [shuffle mode](/browsing/item-details/tv-shows) |
 | **Spoilers** | (Series) Hide episode thumbnails and overviews until played |
 | **Find Episode** | (Series) Find an episode by describing what happens in it. Needs a language model |

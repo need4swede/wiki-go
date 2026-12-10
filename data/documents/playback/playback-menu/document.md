@@ -6,14 +6,15 @@ order: 30
 
 The in-player menu for everything about the current stream.
 
-On Apple TV, choose **Audio**, **Subtitles**, **Video**, **Chapters**, **Episodes**, or **Info** from the action row.
-On iPhone and iPad, tap **Audio**, **Subtitles**, **Video**, **Chapters**, **Episodes**, or **Info** in the controls.
+On Apple TV, choose **Audio**, **Subtitles**, **Video**, **Beam**, **Chapters**, **Episodes**, or **Info** from the action row.
+On iPhone and iPad, tap **Audio**, **Subtitles**, **Video**, **Beam**, **Chapters**, **Episodes**, or **Info** in the controls.
 
 | Category | What's Inside |
 |-----|---------------|
 | **Audio** | Track selection, sound presets, Night Mode, A/V sync |
 | **Subtitles** | Track selection, style, timing, position |
 | **Video** | Quality, playback speed, zoom, de-interlacing |
+| **Beam** | Send to another device, or Sync playback (Server, Local, Relay) |
 | **Chapters** | Jump to a chapter |
 | **Episodes** | Play another episode of the show |
 | **Info** | Codec, bitrate, and stream details |
@@ -116,12 +117,22 @@ It isn't saved to Settings, so each new player starts at Normal.
 Playback Speed works on every server, for streamed and downloaded videos.
 
 - Dolby Atmos only plays at Normal speed. At any other speed the track plays as surround sound with a short audio restart, and Atmos returns when you go back to Normal.
-- Watch Together always plays at Normal. The row says it isn't available during Watch Together.
+- Beam Sync always plays at Normal. The row says it isn't available during an active Beam Sync session.
 - Pre-rolls play at Normal. Your speed applies to the feature that follows.
 - A slow connection can rebuffer sooner at higher speeds.
 
 **De-interlacing** controls combing removal for interlaced sources like DVDs and TV broadcasts: **Auto** engages when frames are flagged interlaced, **On** forces it, **Off** never de-interlaces.
 Available on the Trident engine.
+
+## Beam
+
+**Send** moves what you're watching to another device, at the same second with the same version and tracks.
+Playback here stops once the other device starts.
+Available on Jellyfin and Emby with Neptune Pro, for streamed videos.
+
+**Sync** watches the current title in step with other devices via **Server** (Jellyfin SyncPlay, free), **Local** (local network, Neptune Pro, including offline downloads), or **Relay** (internet room code, Neptune Pro).
+When an active session is running, selecting **Sync** opens the live session controls directly.
+See [Beam & Devices](/playback/links-and-remote-control#beam--devices-neptune-pro).
 
 ## Chapters
 

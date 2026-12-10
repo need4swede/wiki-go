@@ -23,6 +23,9 @@ Both work on Apple TV, iPhone, and iPad.
 |---|---|---|---|---|
 | **Links** | Yes | Yes | Yes | Yes |
 | **Remote control from the server** | Yes | Yes | No | No |
+| **Beam (Send)** | Yes | Yes | No | No |
+| **Beam (Sync)** | Server, Local, Relay | Local, Relay | Local, Relay | Local, Relay |
+| **Devices page** | Yes | Yes | No | Administrators |
 
 Plex removed remote control of players from its own apps and has no replacement for other apps to use.
 On Plex and Silo, use links.
@@ -157,14 +160,40 @@ On Jellyfin, that's the remote control permissions in each user's settings.
 
 ## Beam & Devices (Neptune Pro)
 
-**Beam** sends a movie, show, season, episode, or collection to another device running Neptune (or another app that takes server commands).
-You'll find **Beam** on every title page and inside the playback menu's **Video** tab on Apple TV, iPhone, and iPad.
+**Beam** brings **Send** and **Sync** together in one place.
+You'll find **Beam** with the actions on movie, show, season, episode, and collection pages, and in the **Beam** category of the playback menu, on Apple TV, iPhone, and iPad.
 
-- From a title page, Beam starts from your current progress on this account (or from the beginning if you haven't started it).
+### Beam Send
+
+**Send** hands a movie, show, season, episode, or collection over to another device running Neptune (or another app that takes server commands).
+Send works with Jellyfin and Emby. Plex and Silo do not support it at this time, and the playback menu does not offer Send for downloaded videos.
+
+- From a title page, Send starts from your current progress on this account (or from the beginning if you haven't started it).
   Shows and seasons pick your next episode, and collections send their titles in order.
-- From the playback menu, Beam sends the exact second, version, and audio and subtitle tracks you are watching.
+- From the playback menu, Send hands over the exact second, version, and audio and subtitle tracks you are watching.
   Playback on this device stops only after the other device confirms it has started.
-- Beam and Beam Here carry a catalogue reference alongside the server item ID, so they also work when the two devices are signed in to different servers that both have the title.
+
+### Beam Sync
+
+**Sync** lets two or more devices watch the same title together in step across Apple TV, iPhone, and iPad.
+
+| Mode | Availability | How It Connects |
+|------|--------------|-----------------|
+| **Server** | Free (Jellyfin) | Uses Jellyfin SyncPlay groups. Anyone signed in to the same Jellyfin server can create or join a group, including non-Neptune Jellyfin clients |
+| **Local** | Neptune Pro (all servers, plus offline downloads) | Direct peer-to-peer sync over your local network. Apple TV displays a QR code guests can scan to join |
+| **Relay** | Neptune Pro (all servers) | Syncs over the internet using a short 6-character room code or QR code |
+
+Starting **Beam > Sync** from a title page opens playback paused in a lobby (respecting Resume / Restart and Impatient Mode settings) so guests can join before the movie begins.
+
+- **Ready check:** Guests load the host's timestamp, buffer for smooth playback, and report **Ready** back to the host. The Start button stays visible while guests load and becomes active once everyone is ready.
+- **Guest control:** Guests join in follow-only mode by default. Follow-only guests have timeline scrubbing and local skip controls locked, and can tap **Pause** to send a debounced pause request to the host (who sees a brief notification). For invited Local and Relay sessions, the host can toggle **Guests Can Control** on or off live from the Beam session view.
+- **Uninterrupted host:** Once watching together, the host never pauses or stalls when a guest buffers or falls behind. Guests catch up smoothly on their own and see short status pills (**Syncing**, **Paused**, **Seeking**) when needed.
+- **Automatic cleanup:** Exiting playback ends any active Beam Sync session immediately and notifies connected guests.
+
+To let other devices on your network or server discover and join what you're watching without setting up a lobby first, configure **Settings > Playback > Advanced > Broadcast My Sessions** (**Never**, **Locally**, or **Always**).
+An idle broadcast with no guests joined stays out of the Beam menu and does not lock playback speed until someone actually joins.
+
+### Devices & Beam Here
 
 **Settings > Account > Devices** shows the devices signed in to your server, who is using each one, and what it's playing.
 It's available on Apple TV, iPhone, and iPad with Jellyfin, Emby, and for Silo administrators.
@@ -195,10 +224,10 @@ The list refreshes every few seconds while the page is open.
 A device has to have Neptune open on screen to answer.
 An asleep Apple TV or a backgrounded app can't be reached, and an iPhone or iPad can't wake or launch Neptune on an Apple TV.
 
-Controlling other devices (Beam, Beam Here, and the Devices page) requires Neptune Pro on the device you're controlling from.
+Beam Send, Beam Sync (Local and Relay), Beam Here, and the Devices page require Neptune Pro on the device you're controlling or hosting from.
 It's listed as **Device Control** in Neptune Pro.
-The devices you control don't need Pro.
-Links and remote control from your server stay free.
+Devices you control with Send don't need Pro.
+Links, remote control from your server, and Beam Sync (Server) stay free.
 
 ## Home Assistant
 
@@ -244,8 +273,7 @@ Home Assistant's built-in Emby integration can pause, seek, and stop, but it can
 ## Current Limits
 
 - A device has to have Neptune open to answer a Beam or remote command. An asleep Apple TV or a suspended app can't be reached, and an iPhone or iPad can't launch Neptune on an Apple TV.
-- On Silo, only server administrators see active sessions on the Devices page, and Silo sessions support Pause, Resume, and Stop (not starting a new title through the server).
-- There is no setting to turn links or remote control off.
+- On Silo, the Devices page is for server administrators. Silo does not support starting a title on another device at this time.
 
 ## Privacy
 

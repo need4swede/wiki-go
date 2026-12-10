@@ -27,6 +27,7 @@ How library content presents itself on Home:
 | Setting | Description |
 | --- | --- |
 | **Libraries** | Reorder or hide libraries on the home screen |
+| **Allow Links to Hidden Libraries** | Let [links, Beam, and Pins](/playback/links-and-remote-control#what-neptune-does-with-a-request) open titles that are only in hidden libraries (default on) |
 | **Group Movies into Collections** | Fold movies into their collections on the Movies tab: Off, Auto, or On |
 | **Keep Sorting Preference** | Remember your last sort in browse views |
 | **Display Titles / Display Year / Display Card Labels** | What text appears under library cards |

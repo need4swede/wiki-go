@@ -85,6 +85,7 @@ See [Supported Media Servers](/getting-started/backends) for current availabilit
 | [Playback Menu](/playback/playback-menu) | In-player audio, subtitles, video, chapters, episodes, and info |
 | [Conductor](/playback/conductor) | Track and version selection, with optional Pro learning |
 | [Picture in Picture & Background Playback](/playback/outside-the-app) | Continue video or audio outside Neptune on iPhone and iPad |
+| [Links & Remote Control](/playback/links-and-remote-control) | Beam between devices, links, and remote control |
 
 ### Personalization
 

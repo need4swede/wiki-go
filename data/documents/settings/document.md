@@ -44,6 +44,7 @@ See [Accounts & Profiles](/personalization/profiles).
 |-------|------------------|
 | **Preferences** | Appearance, Conductor and Compass where available, and backup or local customization |
 | **Servers** | Your account's server connection, its addresses, and supported server administration |
+| **Devices** | Other devices signed in to your server, with playback controls and Beam Here. See [Beam & Devices](/playback/links-and-remote-control#beam--devices-neptune-pro) |
 | **Seerr** | Sign-in, requests, saved addresses, Seerr Preferences, and disconnect |
 | **Sign-In & Security** | Account PIN, automatic sign-in, account picture, and the administrator passcode where available |
 | **Sign Out** | Sign out of this account on the device |

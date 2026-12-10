@@ -174,6 +174,7 @@ See [Picture in Picture & Background Playback](/playback/outside-the-app) for th
 | **Prevent Screensaver on Pause** | Keep the screensaver away while paused (default off) |
 | **Full Video Caching** | When paused, cache the remaining video to disk (default off) |
 | **De-Interlacing** | Auto, On, or Off. Removes combing artifacts from interlaced content like DVDs and broadcasts (default Auto) |
+| **Broadcast My Sessions** | Never (default), Locally (same network), or Always (same server, Jellyfin). Lets other devices discover and join what you're watching via [Beam Sync](/playback/links-and-remote-control#beam-sync) without showing an active session in the Beam menu until someone joins |
 
 Ordinary caching remains active with **Full Video Caching** off and keeps a bounded working window for the current playback session.
 With the setting on, pausing lets Neptune cache toward the end of the video using safe available storage.
